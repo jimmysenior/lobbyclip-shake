@@ -46,6 +46,7 @@
 - [Canva AI](https://canva.com) - AI-powered design tools
 - [Remove.bg](https://remove.bg) - AI background removal
 - [Runway](https://runwayml.com) - AI video editing
+- [LobbyClip](https://www.lobbyclip.com/) - Two-photo hotel-lobby duo videos; free layout previews, paid MP4 generation.
 
 ## Productivity
 
